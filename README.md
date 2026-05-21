@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Loan Calculator Web App
 
-## Getting Started
+A modern and interactive Loan Calculator web application that helps users accurately estimate their loan repayment details with real-time calculations and visual insights.
 
-First, run the development server:
+The application allows users to input:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+* Loan Amount
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+* Down Payment
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+* Interest Rate
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+* Loan Duration
 
-## Learn More
+* Loan Start Date
 
-To learn more about Next.js, take a look at the following resources:
+* Extra Monthly Payments
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+* Annual Extra Payments
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Based on the provided details, the calculator instantly computes:
 
-## Deploy on Vercel
+* Monthly EMI Payment
+  
+* Total Interest Payable
+  
+* Total Amount Payable
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The project also includes:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+* 📊 Live Interactive Charts for better financial visualization
+  
+* 📅 Month-wise Amortization Schedule
+  
+* 📄 Downloadable PDF Report containing complete loan repayment details for every month throughout the loan duration
+  
+* ⚡ Real-time updates for all calculations
+
+This project is designed to provide users with a clear understanding of their loan repayment journey and help them plan their finances more effectively.
+
+🔗 Live Demo: [Loan Calculator App](https://loan-calculator-taupe-psi.vercel.app/)
